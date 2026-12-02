@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
-+ [az9713/wispr-flow-rea-teardown](https://github.com/az9713/wispr-flow-rea-teardown) - Wispr Flow reverse-engineered with REA (static teardown) + flowlite: a 64-line local rebuild with test receipts
-+ [Jakeschincariol/console-skill](https://github.com/Jakeschincariol/console-skill) - 11 Claude skills that port PlayStation 2 games you own to PC: reverse engineer the code, rebuild the graphics and backend, any controller, play it anywhere, then mod it however you want.
-+ [KarlssonChristoffer/DiskLens](https://github.com/KarlssonChristoffer/DiskLens) - WinDirStat-style disk usage analyzer for Windows 11 (Rust + Tauri + Svelte). Written entirely by an AI (Claude) with REA reverse engineering; the code is unreviewed.
-+ [MG1937/ASC](https://github.com/MG1937/ASC) - ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.
-+ [Nowng/rea-mcp](https://github.com/Nowng/rea-mcp) - REA: Reverse Engineer Anything MCP server for LM Studio.
++ [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy) - Infrastructure as Effects
++ [NathanP278/openCalory](https://github.com/NathanP278/openCalory) - Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal scanning.
++ [elboletaire/manga-downloader](https://github.com/elboletaire/manga-downloader) - 📚 Download manga (and comics) from 500+ online reading websites
++ [sudo-py-dev/reclaim](https://github.com/sudo-py-dev/reclaim) - Rust desktop file recovery with native drive discovery, filtered recovery, and English/Hebrew RTL support
++ [joaosantos99/figcraft-snapshot](https://github.com/joaosantos99/figcraft-snapshot) - Pick any element on a web page and paste it into FigCraft as editable layers, with flex and grid as auto layout.
 
-// Last update: 2026-12-01 15:13 UTC
+// Last update: 2026-12-02 20:55 UTC
 ```
 
 <p>
