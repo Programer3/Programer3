@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
++ [occupysaas/zeroauthy](https://github.com/occupysaas/zeroauthy) - A clean room recreation of Auth0 with 1:1 drop in replacement feature parity.
++ [occupysaas/salescompel](https://github.com/occupysaas/salescompel) - A clean room recreation of Salesforce with 1:1 drop in replacement feature parity.
 + [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy) - Infrastructure as Effects
 + [NathanP278/openCalory](https://github.com/NathanP278/openCalory) - Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal scanning.
 + [elboletaire/manga-downloader](https://github.com/elboletaire/manga-downloader) - 📚 Download manga (and comics) from 500+ online reading websites
-+ [sudo-py-dev/reclaim](https://github.com/sudo-py-dev/reclaim) - Rust desktop file recovery with native drive discovery, filtered recovery, and English/Hebrew RTL support
-+ [joaosantos99/figcraft-snapshot](https://github.com/joaosantos99/figcraft-snapshot) - Pick any element on a web page and paste it into FigCraft as editable layers, with flex and grid as auto layout.
 
-// Last update: 2026-12-04 00:33 UTC
+// Last update: 2026-12-05 06:55 UTC
 ```
 
 <p>
