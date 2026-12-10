@@ -38,18 +38,18 @@ programer3@github -----------------------------------------------------------
 + Email:............... amankmcs@gmail.com
 
 - GitHub Stats ---------------------------------------------------------------
-+ Repos:..... 39 {Contributed (this year): 0} | Stars:.......... 26
++ Repos:..... 39 {Contributed (this year): 0} | Stars:.......... 27
 + Commits:................ 90 | Followers:....... 74
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
++ [i18next/react-i18next](https://github.com/i18next/react-i18next) - Internationalization for react done right. Using the i18next i18n ecosystem.
 + [ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) - AI system design guide for engineers building production AI systems and evals.
 + [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
 + [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - A collection of agent skills that help you build great interfaces.
 + [neutrinolabs/xrdp](https://github.com/neutrinolabs/xrdp) - xrdp: an open source RDP server
-+ [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) - AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
 
-// Last update: 2026-12-09 10:35 UTC
+// Last update: 2026-12-10 13:53 UTC
 ```
 
 <p>
