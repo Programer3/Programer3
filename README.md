@@ -44,12 +44,12 @@ programer3@github -----------------------------------------------------------
 
 - Recently Starred ---------------------------------------------------------------
 + [alliedmodders/sourcemod](https://github.com/alliedmodders/sourcemod) - SourceMod - Source Engine Scripting and Administration
-+ [i18next/react-i18next](https://github.com/i18next/react-i18next) - Internationalization for react done right. Using the i18next i18n ecosystem.
++ [i18next/react-i18next](https://github.com/i18next/react-i18next) - react-i18next connects i18next to React: useTranslation and Trans in your components, the same translation files and t() as everywhere else.
 + [ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) - AI system design guide for engineers building production AI systems and evals.
 + [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
 + [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - A collection of agent skills that help you build great interfaces.
 
-// Last update: 2026-12-12 14:15 UTC
+// Last update: 2026-12-13 12:38 UTC
 ```
 
 <p>
