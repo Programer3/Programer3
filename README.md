@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
++ [flectar/mail](https://github.com/flectar/mail) - Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
++ [bennettc1213/clipmint-app](https://github.com/bennettc1213/clipmint-app) - Free, open-source AI video clipper (OpusClip alternative). Long video in, captioned vertical clips out. Runs in your browser — web, Windows, macOS, Linux, ChromeOS, Android, iOS.
 + [WaveringAna/SimpleLink](https://github.com/WaveringAna/SimpleLink) - A very performant and light (2mb in memory) link shortener and tracker. Written in Rust and React and uses Postgres/SQLite.
 + [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) - Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.
 + [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) - ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)
-+ [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) - One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
-+ [glincker/awesome-selfhosted-ai](https://github.com/glincker/awesome-selfhosted-ai) - Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.
 
-// Last update: 2026-12-24 05:31 UTC
+// Last update: 2026-12-25 05:18 UTC
 ```
 
 <p>
