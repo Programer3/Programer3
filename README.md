@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
-+ [alisson-anjos/LatentFlow](https://github.com/alisson-anjos/LatentFlow) - Node-based visual AI training and dataset studio. PyTorch first: our own training code, as few wrappers as possible.
-+ [MiniMax-AI/MiniMax-H3-Image](https://github.com/MiniMax-AI/MiniMax-H3-Image) - MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing.
-+ [mickmumpitz/mickmumpitz-studio](https://github.com/mickmumpitz/mickmumpitz-studio) - No description.
-+ [ibelick/mesurer](https://github.com/ibelick/mesurer) - Inspect, annotate, and give feedback on any live interface.
-+ [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) - Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
++ [ModelChief/ComfyUI-ModelJutsu](https://github.com/ModelChief/ComfyUI-ModelJutsu) - No description.
++ [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rust.
++ [hackclub/site](https://github.com/hackclub/site) - 🚩 The fourth iteration of the Hack Club site!
++ [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) - AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, intelligent routing, sticky sessions, failover, real-time logs, cost and usage tracking. Production ready.
++ [Mxoder/LLM-from-scratch](https://github.com/Mxoder/LLM-from-scratch) - 一些 LLM 方面的从零复现笔记
 
-// Last update: 2026-12-26 05:16 UTC
+// Last update: 2026-12-27 05:01 UTC
 ```
 
 <p>
