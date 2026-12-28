@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
++ [CluvexStudio/Aether](https://github.com/CluvexStudio/Aether) - A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.
++ [alesha-pro/tools](https://github.com/alesha-pro/tools) - Tools, ComfyUI workflows and benchmark configs from a 4x RTX 3090 local-inference rig
++ [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) - AI-native design editor. Open-source Figma alternative.
 + [ModelChief/ComfyUI-ModelJutsu](https://github.com/ModelChief/ComfyUI-ModelJutsu) - No description.
 + [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Send files between two computers with a short code. End-to-end encrypted, no accounts. Written in Blood, with a small desktop window in Rust.
-+ [hackclub/site](https://github.com/hackclub/site) - 🚩 The fourth iteration of the Hack Club site!
-+ [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) - AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with observability, guardrails, streaming, intelligent routing, sticky sessions, failover, real-time logs, cost and usage tracking. Production ready.
-+ [Mxoder/LLM-from-scratch](https://github.com/Mxoder/LLM-from-scratch) - 一些 LLM 方面的从零复现笔记
 
-// Last update: 2026-12-27 05:01 UTC
+// Last update: 2026-12-28 05:35 UTC
 ```
 
 <p>
