@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
-+ [session-foundation/session-android](https://github.com/session-foundation/session-android) - Session Android - A Decentralized, Onion Routed, Private Messenger
-+ [threema-ch/threema-android](https://github.com/threema-ch/threema-android) - Threema App for Android.
-+ [gitilla/gitilla](https://github.com/gitilla/gitilla) - Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines.
-+ [Sujalx77/Rustyrar](https://github.com/Sujalx77/Rustyrar) - Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2
-+ [google/vrooom](https://github.com/google/vrooom) - No description.
++ [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
++ [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) - Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
++ [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
++ [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) - Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
++ [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
-// Last update: 2026-12-30 05:41 UTC
+// Last update: 2026-12-31 05:42 UTC
 ```
 
 <p>
