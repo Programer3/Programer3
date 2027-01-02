@@ -43,13 +43,13 @@ programer3@github -----------------------------------------------------------
 - Lines of Code: .... 196,420 (Estimated)
 
 - Recently Starred ---------------------------------------------------------------
-+ [fishcrit/tf2-hud-inputdisplay](https://github.com/fishcrit/tf2-hud-inputdisplay) - A HUD-based input display for Team Fortress 2
-+ [fishcrit/tf2-hud-speedometer](https://github.com/fishcrit/tf2-hud-speedometer) - A HUD-based speedometer for Team Fortress 2
-+ [sanderlingbrowser/sanderling](https://github.com/sanderlingbrowser/sanderling) - A quick little browser, 100% Rust, with its own JavaScript engine and WebGL. Blocks ads and runs Chromium extensions. Early preview for Windows, macOS and Linux.
-+ [nilbuild/cute-icon](https://github.com/nilbuild/cute-icon) - Skill to draw animated icons for your app or site
-+ [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) - "Vibe-Trading: Your Personal Trading Agent"
++ [carrotwaxr/peek-stash-browser](https://github.com/carrotwaxr/peek-stash-browser) - Media browser app for Stash with multiple users, playlists, and UI customization
++ [code-with-antonio/open-studio](https://github.com/code-with-antonio/open-studio) - No description.
++ [Grenish/expressive](https://github.com/Grenish/expressive) - An open-source design system inspired by Google's Material 3 Expressive, designed for modern web frameworks like React, Next.js, and beyond.
++ [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) - A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins
++ [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) - OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.
 
-// Last update: 2027-01-01 06:01 UTC
+// Last update: 2027-01-02 05:31 UTC
 ```
 
 <p>
